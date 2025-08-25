@@ -1,0 +1,4 @@
+{
+    "image": "deneme.png",
+    "result": "Category | Item | Value\nCustomer | Customer | 87\nCustomer | Invoice | 2385143780\nCustomer | Invoice | 2385143780\nShip | Ship | 3151\nShip | AirYMOND | 3151\nShip | SAUNDERS | 3151\nShip | AirYMOND | 3151"
+}
